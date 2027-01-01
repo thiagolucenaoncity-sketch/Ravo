@@ -3,13 +3,13 @@
   "ambiguous_not_merged": 0,
   "cross_source_confirmations": 0,
   "input_counts": {
-    "osm": 16086
+    "osm": 16089
   },
   "match_radius_m": 12.0,
   "matched_records": 0,
   "max_coordinate_shift_m": 5.0,
   "nearby_duplicates_suppressed": 0,
-  "output_count": 16086,
+  "output_count": 16089,
   "primary": "OpenStreetMap (ODbL)",
   "warning": "Sources may be incomplete. Not all nearby nodes refer to the same device."
 }
